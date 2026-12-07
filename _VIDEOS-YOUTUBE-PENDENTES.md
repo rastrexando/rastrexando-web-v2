@@ -5,9 +5,18 @@ eleventyExcludeFromCollections: true
 
 # Seguimiento de vídeos de YouTube
 
-Última actualización: **2026-11-20**.
+Última actualización: **2026-12-06**.
 
 > Registro de investigación incremental. No eliminar candidatos sin una asociación clara: los casos dudosos quedan para consultar con Carlos.
+
+## Actualización — 2026-12-06
+
+- Punto de partida confirmado: **2026-11-02**, vídeo de Moscoso `7NZTHPEFxFg`, que sigue siendo el más reciente del catálogo.
+- Revisadas primeras tandas visibles de YouTube para `rastrexo after:2026-11-02`, `andaina terror after:2026-11-02`, `"rastrexo" 2026`, `Ghalowin Moscoso`, `Cultural Verducido after:2026-11-02`, `"andaina nocturna" after:2026-11-02`, `"Camiño do Terror" 2026`, `VIGOrienta Samain 2026` y `Coruxo terror 2026`.
+- Resultado: **ningún vídeo nuevo disponible y vinculable inequívocamente a nuestras fichas** en las búsquedas revisadas. No se añadieron vídeos al catálogo. Búsqueda parcial, no exhaustiva.
+- Candidato no verificable conservado: **Rastrexo Ghalowin Moscoso 2026**, https://www.youtube.com/watch?v=q0g0i4rgUZs. El buscador lo indexa, pero YouTube devuelve «This video isn't available any more» y estado `ERROR` / `This video is unavailable`. No se pudieron verificar canal ni fecha de publicación; no incorporarlo mientras no esté disponible. No se afirma que fuese publicado después del 2 de noviembre.
+- Descartado tras verificar descripción: **SAMAIN VIVO 2026 | TRAILER OFICIAL**, `HJ0urS6h1Vc`, canal Naim Codeseda Tielas, publicado el **2026-12-01**. Es una creación escénica colectiva de danza, interpretación y música, no un rastrexo ni una andaina del catálogo.
+- El buscador web devolvió un resultado útil y después límites temporales; se continuó directamente con YouTube.
 
 ## Actualización — 2026-11-20
 
