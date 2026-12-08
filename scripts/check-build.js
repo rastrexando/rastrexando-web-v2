@@ -345,7 +345,7 @@ if (fs.existsSync(homePath)) {
     '/axuda/',
     '/sobre/',
     'https://www.facebook.com/rastrexando',
-    'mailto:carlos@rastrexando.eu'
+    'mailto:rastrexando@carlosg.eu'
   ]) {
     check(footerNavigation.includes(`href="${footerHref}"`), `O footer non enlaza ${footerHref}`);
   }
