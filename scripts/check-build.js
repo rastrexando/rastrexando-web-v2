@@ -289,6 +289,8 @@ check(htmlFiles.length >= 250, `Só se xeraron ${htmlFiles.length} páxinas HTML
 check(!fs.existsSync(path.join(outputRoot, "AGENTS", "index.html")), "Publicouse AGENTS.md");
 check(!fs.existsSync(path.join(outputRoot, "CORRECCIONS", "index.html")), "Publicouse CORRECCIONS.md");
 check(!fs.existsSync(path.join(outputRoot, ".opencode")), "Publicouse o directorio .opencode");
+check(!fs.existsSync(path.join(outputRoot, ".agents")), "Publicouse o directorio .agents");
+check(!fs.existsSync(path.join(outputRoot, "openspec")), "Publicouse o directorio openspec");
 
 const homePath = path.join(outputRoot, "index.html");
 if (fs.existsSync(homePath)) {

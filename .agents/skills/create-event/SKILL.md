@@ -1,3 +1,8 @@
+---
+name: create-event
+description: Create and verify Rastrexando event pages from original sources, including posters, approximate locations, organisers, videos and notices.
+---
+
 # Create Event Skill
 
 This skill creates new rastrexos, andainas, orientation events, and related activities for the Rastrexando site.
@@ -144,7 +149,7 @@ Omit `source_url` when no event-specific original source is available. Organizat
 
 ### 9. Verify the build
 
-Run `npx @11ty/eleventy` to ensure the site builds without errors.
+Run `npm test` to rebuild the site and run its automated checks. Report any failures; do not treat a successful build alone as a complete verification.
 
 ## Example
 

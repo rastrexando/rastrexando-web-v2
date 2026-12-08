@@ -78,5 +78,14 @@ Leaflet and MarkerCluster versions are pinned in [`package.json`](package.json).
 - Year directories must exist in both `calendarios/` and `recursos/imaxes/`
 - Year must be listed in `_data/years.json`
 
+## Behavioural specifications (OpenSpec)
+
+- [`openspec/specs/`](openspec/specs/) records agreed product behaviour; this file remains the source for repository conventions. The initial baseline covers the homepage only.
+- Write OpenSpec artifacts in clear British English; preserve literal Galician UI strings and existing identifiers.
+- For substantial behavioural changes, review the relevant specs and propose updates under `openspec/changes/` before implementation. Routine event, video and organisation content edits do not require a change proposal.
+- Repository-local workflow skills live in `.agents/skills/` (universal agents target). OpenSpec CLI 2.2.0 was used for initial setup. Refresh generated skills with `openspec update`; keep project guidance in `openspec/config.yaml`, not generated skills.
+- Validate with `openspec validate --all --strict --no-interactive` and run `npm test` for website checks. Specification validation does not establish implementation correctness; report coverage gaps and discrepancies explicitly.
+- `.agents/` and `openspec/` must remain excluded in `.eleventyignore` so internal Markdown never becomes public pages.
+
 ## Skills
-- [Create Event](.opencode/skills/create-event/skill.md) — create new rastrexos/andainas
+- [Create Event](.agents/skills/create-event/SKILL.md) — create new rastrexos/andainas. Custom skills share `.agents/skills/` with generated OpenSpec skills; keep custom names distinct from OpenSpec's built-ins.

@@ -1,0 +1,20 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  Rastrexando is an Eleventy 3 static site using Nunjucks, Node.js 24.x and npm.
+  The public interface is in Galician. Follow AGENTS.md for repository conventions.
+  Write OpenSpec artifacts in clear British English, preserving literal Galician
+  interface strings and existing code identifiers. Keep structural headings and
+  SHALL/MUST keywords in English.
+  Main specs describe agreed current behaviour; changes describe proposed updates.
+  Check implementation and existing tests before documenting a baseline. Surface
+  contradictions rather than documenting suspected bugs as intended behaviour.
+  npm test builds the site and runs scripts/check-build.js; OpenSpec validation
+  checks specification structure, not website correctness.
+
+rules:
+  specs:
+    - Use concrete WHEN/THEN scenarios with observable outcomes.
+    - Keep product behaviour separate from repository instructions and test coverage notes.
+    - Do not require OpenSpec proposals for routine event, video or organisation content edits.
